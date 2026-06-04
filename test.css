@@ -1,0 +1,182 @@
+select {
+  margin: 10px;
+  padding: 10px;
+  padding-right: 200px;
+  font-size: 16px;
+  border: 2px solid #4f46e5;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+input {
+  margin: 10px;
+  padding: 10px;
+  padding-right: 100px;
+  font-size: 16px;
+  border: 2px solid #4f46e5;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+.Navbar-container {
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #4f46e5;
+    width: 80%;
+    padding: 5px 0 0 0;
+    font-size: 20px;
+}
+.Navbar-container span {
+    font-size: 50px;
+    font-weight: bold;
+    color: yellow;
+}
+
+.Food-container {
+    margin-top: 190px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0 0 0;
+    width: 100%;
+    background-color: #ccc;
+    padding-bottom: 20px;
+}
+.food-item {
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    background-color: white;
+}
+.food-item img{
+    border-radius: 10%;
+    height: 200px;
+    width: 200px;
+}
+.food-item button{
+    height: 25px;
+    width: 100px;
+    background-color: black;
+    color: white;
+}
+.food-item button:hover{
+    height: 25px;
+    width: 100px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+.food-item p{
+    font-size: 18px;
+    font-weight: bold;
+}
+.checkout-container {
+    position: sticky;
+    right: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: gray;
+    width: 20%;
+    height: 70%;
+    color: black;
+    padding-bottom: 10px;
+}
+.checkout-container button{
+    font-size: 20px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+}
+.checkout-container button:hover{
+    font-size: 20px;
+    padding: 10px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+.Main-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    box-sizing: border-box
+}
+.shop-container {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+}
+.checkout-Items {
+    background-color:  #ccc;
+    padding: 20px;
+    width: 70%;
+}
+
+
+
+
+
+
+
+.site-footer {
+    background-color: #1f2937; /* Dark charcoal for contrast */
+    color: white;
+    padding: 10px 0 20px 0;
+    margin-top: 20px; /* Space between the shop and footer */
+    width: 100%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-section {
+    margin-bottom: 10px;
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    color: #4f46e5; /* Using your theme color */
+    margin-bottom: 15px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #374151;
+    font-size: 14px;
+    color: #9ca3af;
+}

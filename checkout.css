@@ -1,0 +1,122 @@
+.Navbar-container {
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    background-color: #4f46e5;
+    width: 100%;
+    padding: 10px 0 0 0;
+}
+.Navbar-container span {
+    font-weight: bold;
+    color: yellow;
+}
+
+.Navbar-container h1{
+    margin-left: 39%;
+}
+
+.Navbar-container img{
+    padding-left: 20px;
+    height: 50px;
+    width: 50px;
+}
+
+
+.Main-container{
+    margin-top: 130px;
+    margin-left: 10%;
+    height: 500px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    background-color: #ccc;
+} 
+
+.checkout-container {
+    width: 30%;
+    margin-left: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.payment-container {
+    width: 60%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    margin-left: 20px;
+}
+
+.payment-container button {
+    background-color: black;
+    color: white;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.payment-container button:hover {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+
+.site-footer {
+    background-color: #1f2937; /* Dark charcoal for contrast */
+    color: white;
+    padding: 10px 0 20px 0;
+    margin-top: 20px; /* Space between the shop and footer */
+    width: 100%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-section {
+    margin-bottom: 10px;
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    color: #4f46e5; /* Using your theme color */
+    margin-bottom: 15px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #374151;
+    font-size: 14px;
+    color: #9ca3af;
+}
