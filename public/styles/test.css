@@ -45,6 +45,7 @@ input {
     padding: 20px 0 0 0;
     width: 100%;
     background-color: #ccc;
+    width: 80%;
     padding-bottom: 20px;
 }
 .food-item {
@@ -78,7 +79,7 @@ input {
     font-weight: bold;
 }
 .checkout-container {
-    position: sticky;
+    position: fixed;
     right: 0;
     top: 0;
     display: flex;
@@ -86,7 +87,6 @@ input {
     flex-direction: column;
     background-color: gray;
     width: 20%;
-    height: 70%;
     color: black;
     padding-bottom: 10px;
 }
