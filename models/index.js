@@ -35,6 +35,18 @@ module.exports = (() => {
     models.Order.belongsToMany(models.Product, {through: models.OrderItem})
     models.Product.belongsToMany(models.Order, {through: models.OrderItem})
 
+    // expose direct belongsTo relations on through/join models so they can be
+    // queried/included directly (e.g. models.productcart.findAll({ include: [models.Product] }))
+    if (models.productcart && typeof models.productcart.belongsTo === 'function') {
+      models.productcart.belongsTo(models.Product, { foreignKey: 'productId' })
+      models.productcart.belongsTo(models.Cart, { foreignKey: 'cartId' })
+    }
+
+    if (models.OrderItem && typeof models.OrderItem.belongsTo === 'function') {
+      models.OrderItem.belongsTo(models.Product, { foreignKey: 'productId' })
+      models.OrderItem.belongsTo(models.Order, { foreignKey: 'orderId' })
+    }
+
     models.sequelize = sequelize;
   }
 

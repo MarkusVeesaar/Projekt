@@ -8,9 +8,17 @@ const app = express();
 
 app.use(express.static('public'));
 
-// parse JSON and urlencoded request bodies so req.body is populated
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
+
+// session support for guest carts
+const session = require('express-session')
+app.use(session({
+  secret: 'dev-secret-change-me',
+  resave: false,
+  saveUninitialized: true,
+  cookie: { maxAge: 1000 * 60 * 60 * 24 } // 1 day
+}))
 
 app.set('views', path.join(__dirname, 'public', 'views'));
 app.set('view engine', 'hbs');
@@ -21,14 +29,18 @@ app.engine('hbs', hbs.engine({
     layoutsDir: __dirname + '/public/views/'
 }));
 
+//Routes
+
 const productAdminRoutes = require('./routes/admin/products');
 app.use('/admin', productAdminRoutes);
 
-const productRoutes = require('./routes/shop');
-app.use(productRoutes);
-
-const ShopRoutes = require('./routes/cart');
+const ShopRoutes = require('./routes/shop');
 app.use(ShopRoutes);
+
+const CartRoutes = require('./routes/cart');
+app.use(CartRoutes);
+
+
 
 const sequelize = require('./util/db');
 sequelize.models = models;

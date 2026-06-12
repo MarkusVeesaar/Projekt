@@ -1,16 +1,19 @@
 <div class="article-list">
 
 <div class="Food-container">
-  {{#articles}}
+  {{#Products}}
     <body>
 
 <div class="food-item">
     <img src="{{imageUrl}}" alt="{{name}}">
     <h1>{{name}}</h1>
+  <div class="Price-tag">
     <p>${{price}}</p>
-    <button>Add</button>
+    <p>{{tag}}</p>
+  </div>
+  <button class="add-to-cart" data-id="{{id}}">Add</button>
 </div>
 
-  {{/articles}}
+  {{/Products}}
 </div>
 

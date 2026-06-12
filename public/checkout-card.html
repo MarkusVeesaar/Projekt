@@ -3,35 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <title>Maison Aurelia webshop</title>
-  <link rel="stylesheet" href="Confirmation.css">
+  <link rel="stylesheet" href="/styles/checkout.css">
 </head>
 
 <body>
 <div class="Navbar-container">
-<a href="test.html">
-  <img src="Imges/homepage.svg" alt="Description of image">
+<a href="http://localhost:3012/products">
+  <img src="https://ita24veesaar.ita.voco.ee/Prog%20II/homepage.svg" alt="Homepage">
 </a>
 <h1><span>Maison Aurelia</span> Webshop</h1>
 </div>
 
 <div class="Main-container">
 
-<div class="confirmation-container">
-    <p>Checkout successful!</p>
-</div>
-
 <div class="checkout-container">
-    <h2>Receipt:</h2>
+    <h2>Shopping Cart:</h2>
     <div class="checkout-Items">
-        <p>1 x Grilled pork - $12.99</p>
-        <p>1 x Chicken Salad - $9.99</p>
-        <p>3 x Red Bull - $5.97</p>
-        <p>Delivery: $2.99</p>
     </div>
-    <p>------------------------------------</p>
-    <p style="font-size: 20px;">Total: $25.97</p>
+    <p id="checkoutTotal">Total: $0.00</p>
 </div>
 
+<div class="payment-container">
+    <h2>Payment:</h2>
+
+<form class="payment-form" action="/order" method="POST">
+
+    <label for="card-number">Card Number:</label>
+    <input type="text" id="card-number" name="card-number" required>
+    <br><br>
+
+    <label for="expiry-date">Expiry Date:</label>
+    <input type="text" id="expiry-date" name="expiry-date" placeholder="MM/YY" required>
+
+    <label for="cvv">CVV:</label>
+    <input type="text" id="cvv" name="cvv" required>
+    <br>
+
+    <input type="hidden" name="payment" value="card">
+    <button type="submit" class="checkout-btn">Pay</button>
+
+</form>
+</div>
 </div>
 
 
@@ -60,6 +72,8 @@
         &copy; 2026 Restaurant Webshop | All Rights Reserved
     </div>
 </footer>
+
+<script src="/scripts/checkout.js"></script>
 
 </body>
 </html>

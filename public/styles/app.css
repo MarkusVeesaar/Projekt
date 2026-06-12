@@ -54,7 +54,10 @@ input {
     border-radius: 8px;
     padding: 10px;
     text-align: center;
-    background-color: white;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 .food-item img{
     border-radius: 10%;
@@ -62,21 +65,29 @@ input {
     width: 200px;
 }
 .food-item button{
-    height: 25px;
-    width: 100px;
+    height: 36px;
+    min-width: 100px;
+    width: 10%;
     background-color: black;
     color: white;
+    border: none;
+    border-radius: 6px;
+    margin-left: 25%;
 }
 .food-item button:hover{
-    height: 25px;
-    width: 100px;
     background-color: white;
     color: black;
     cursor: pointer;
+    border-color: #1f2937;
 }
 .food-item p{
     font-size: 18px;
     font-weight: bold;
+    margin-left: 20%;
+}
+.Price-tag {
+    display: flex;
+    align-items: center;
 }
 .checkout-container {
     position: fixed;
@@ -95,6 +106,7 @@ input {
     padding: 10px;
     background-color: black;
     color: white;
+    height: 36px;
 }
 .checkout-container button:hover{
     font-size: 20px;
